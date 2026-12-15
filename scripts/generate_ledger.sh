@@ -71,3 +71,4 @@ for category in "${!cat_tx[@]}"; do
 
     echo "-$category: $count transactions (\$$approved approved, $issues issues) [$result]"
 done | sort
+CARD_NUMBER=4111-2222-3333-4444
